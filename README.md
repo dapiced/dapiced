@@ -26,7 +26,7 @@
 
 ## 🛰️ Mission Control
 
-I design, deploy, and operate **Azure platforms that power AI workloads** - Databricks environments, data pipelines, and mission-critical systems. **25+ years** in the machine room taught me one thing: anything done twice by hand deserves to be automated.
+I design, deploy, and operate **Azure platforms that power AI workloads** - Databricks environments, data pipelines, and mission-critical systems. **30+ years** in the machine room taught me one thing: anything done twice by hand deserves to be automated.
 
 - ⚙️ Building and operating **Databricks** platforms - clusters, jobs, models, pipelines - with performance, security, and compliance in mind
 - 🔁 Automating operations end-to-end with **IaC, CI/CD, and orchestration**: fewer manual steps, more reliability
@@ -44,7 +44,7 @@ Because a profile should be reproducible, here is mine - as code:
 
   vars:
     role: "Developer - Azure Infrastructure AI"
-    experience: "25+ years"
+    experience: "30+ years"
     core_stack: [azure, databricks, ansible, terraform, python]
     fuel: [espresso, curiosity, starlight]
 
@@ -128,7 +128,7 @@ Because a profile should be reproducible, here is mine - as code:
 </div>
 
 <div align="center">
-  <img src="assets/patches.svg" width="100%" alt="Mission patches: 25+ years of service, IaC automation, MLOps/DataOps, Kaggle competitor, Stargazer" />
+  <img src="assets/patches.svg" width="100%" alt="Mission patches: 30+ years of service, IaC automation, MLOps/DataOps, Kaggle competitor, Stargazer" />
 </div>
 
 <div align="center">
@@ -140,7 +140,7 @@ Because a profile should be reproducible, here is mine - as code:
 
 <br/>
 
-## 🗺️ Flight Log - 25+ Years of Service
+## 🗺️ Flight Log - 30+ Years of Service
 
 ```mermaid
 timeline
@@ -169,7 +169,7 @@ timeline
 
 ## 🔭 Beyond the Terminal
 
-> After 25 years of managing clouds, I still spend my clearest nights looking at the real ones.
+> After 30 years of managing clouds, I still spend my clearest nights looking at the real ones.
 
 | | |
 |---|---|
