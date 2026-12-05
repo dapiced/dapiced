@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/dapiced">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&center=true&vCenter=true&width=720&color=58A6FF&lines=Developer+%E2%80%94+Azure+Infrastructure+AI;25%2B+years+automating+complex+systems;MLOps+%C2%B7+DataOps+%C2%B7+Infrastructure+as+Code;Kaggle+competitor+%F0%9F%8F%86+%C2%B7+Data+Science+student;Stargazer+%E2%80%94+of+night+skies+and+repositories+%E2%9C%A8" alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&center=true&vCenter=true&width=720&color=58A6FF&lines=Developer+%E2%80%94+Azure+Infrastructure+AI;30%2B+years+automating+complex+systems;MLOps+%C2%B7+DataOps+%C2%B7+Infrastructure+as+Code;Kaggle+competitor+%F0%9F%8F%86+%C2%B7+Data+Science+student;Stargazer+%E2%80%94+of+night+skies+and+repositories+%E2%9C%A8" alt="Typing animation" />
   </a>
 </p>
 

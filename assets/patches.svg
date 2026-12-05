@@ -13,13 +13,13 @@
     <circle cx="30" cy="95" r="1"/><circle cx="870" cy="38" r="1"/>
   </g>
 
-  <!-- patch 1: 25+ years of service -->
+  <!-- patch 1: 30+ years of service -->
   <g>
     <polygon points="110,19 149.8,42 149.8,88 110,111 70.2,88 70.2,42" fill="#0d1526" stroke="url(#patchGrad)" stroke-width="1.6">
       <animate attributeName="stroke-opacity" values="0.55;1;0.55" dur="4s" repeatCount="indefinite"/>
     </polygon>
     <polygon points="110,25 144.6,45 144.6,85 110,105 75.4,85 75.4,45" fill="none" stroke="#22304f" stroke-width="1"/>
-    <text x="110" y="63" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="url(#patchGrad)">25+</text>
+    <text x="110" y="63" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" fill="url(#patchGrad)">30+</text>
     <text x="110" y="80" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#79c0ff">YEARS</text>
     <text x="110" y="93" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="8.5" letter-spacing="0.8" fill="#8b949e">OF SERVICE</text>
   </g>
