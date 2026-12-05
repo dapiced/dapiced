@@ -122,8 +122,8 @@ Because a profile should be reproducible, here is mine - as code:
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=dapiced&theme=tokyo-night&hide_border=true&radius=8&area=true" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=dapiced&theme=minimal&hide_border=true&radius=8&area=true" alt="Contribution activity graph" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dapiced/dapiced/output/activity-dark.svg" />
+    <img src="https://raw.githubusercontent.com/dapiced/dapiced/output/activity-light.svg" alt="Contribution activity graph, last 31 days" width="100%" />
   </picture>
 </div>
 
